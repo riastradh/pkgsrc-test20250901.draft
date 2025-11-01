@@ -16,6 +16,12 @@ and [SmartOS](https://www.tritondatacenter.com/smartos).
 It's also supported as a first-class option in [OmniOS CE](https://omniosce.org/)
 and [Oasis Linux](https://github.com/oasislinux/oasis).
 
+Infrastructure trial #9
+-----------------------
+
+THIS IS NOT THE REAL PKGSRC REPOSITORY.  This is just throwaway trial
+infrastructure before we finish the final repository transition.
+
 
 Bootstrapping
 -------------
