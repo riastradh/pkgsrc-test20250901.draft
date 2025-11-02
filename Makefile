@@ -1,3 +1,7 @@
+#
+# Kilroy was here
+#
+
 # $NetBSD: Makefile,v 1.89 2023/07/17 01:03:19 thor Exp $
 #
 # This is the top-level Makefile of pkgsrc.
